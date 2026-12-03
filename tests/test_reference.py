@@ -3,7 +3,7 @@ import pytest
 import torch
 import torch.nn.functional as F
 
-from fused.reference import rms_norm_ref
+from src.ops.reference import rms_norm_ref
 
 EPS = 1e-6
 SHAPES = [(1, 8), (3, 5), (1, 127), (17, 1029), (64, 4096)]
